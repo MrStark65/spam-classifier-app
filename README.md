@@ -16,8 +16,8 @@ A simple **Streamlit web app** that predicts whether a message is **Spam** or **
 
 1. **Clone the repository:**
     ```
-    git clone https://github.com/yourusername/spam-classifier-streamlit.git
-    cd spam-classifier-streamlit
+    git clone https://github.com/MrStark65/spam-classifier-app.git
+    cd spam-classifier-app
     ```
 
 2. **Install dependencies:**
@@ -36,7 +36,9 @@ A simple **Streamlit web app** that predicts whether a message is **Spam** or **
 
 Run the app locally:
 
+```bash
 streamlit run app.py
+```
 
 
 - Enter a message in the input box.
